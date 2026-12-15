@@ -834,7 +834,7 @@ public class TestRewriteValve extends TomcatBaseTest {
         doTestRewrite("RewriteCond %{HTTP_HOST} nomatch [OR]\n" +
                 "RewriteCond %{HTTP_HOST} localhost\n" +
                 "RewriteCond %{REQUEST_URI} ^/c/.*\n" +
-                "RewriteRule ^/c/(.*) /z/$1", "/c/other", "/z/other");
+                "RewriteRule ^/c/(.*) /c/z/$1", "/c/other", "/c/z/other");
     }
 
 
